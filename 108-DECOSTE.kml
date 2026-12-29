@@ -5897,6 +5897,22 @@
           </kml:Polygon>
         </kml:MultiGeometry>
       </kml:Placemark>
+      <kml:Placemark>
+        <kml:name>108-26-0126 - 361 S Lakeside Dr</kml:name>
+        <kml:styleUrl>#Completed_rollover</kml:styleUrl>
+        <kml:MultiGeometry>
+          <kml:Point>
+            <kml:coordinates>-95.31366029613865,30.876040538794236,0</kml:coordinates>
+          </kml:Point>
+          <kml:Polygon>
+            <kml:outerBoundaryIs>
+              <kml:LinearRing>
+                <kml:coordinates>-95.31374152702567,30.876213863039435,0 -95.31332236430222,30.876301666266773,0 -95.31365447868437,30.87567492064617,0 -95.31385404917862,30.87596856736486,0 -95.31405179832605,30.87601637712001,0 -95.31383547591975,30.87617060534036,0 -95.31374152702567,30.876213863039435,0 -95.31374152702567,30.876213863039435,0</kml:coordinates>
+              </kml:LinearRing>
+            </kml:outerBoundaryIs>
+          </kml:Polygon>
+        </kml:MultiGeometry>
+      </kml:Placemark>
     </kml:Folder>
   </kml:Document>
 </kml:kml>
